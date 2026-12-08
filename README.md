@@ -8,6 +8,12 @@ Maintained by John Houser (john.houser@multco.us) for Multnomah County Library
 
 NOTES: custom Information fails on test, LOSFORMAT policy does not exist
 
+## Requirements
+
+- **Node.js**: `^22.13.0 || >=24` (required by the ESLint 10 / `neostandard` 0.14 lint toolchain and declared in `package.json` `engines.node`).
+- Run tests: `npm test`
+- Run linter: `npm run lint`
+
 ## SBAPI endpoints 
 
 ### _userkey_ – returns user key/user barcode/home library/barcode expiration date when querying a user barcode 

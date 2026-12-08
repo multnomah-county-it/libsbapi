@@ -10,6 +10,9 @@
   },
   "author": "",
   "license": "ISC",
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
   "dependencies": {
     "@hapi/good": "^9.0.1",
     "@hapi/good-console": "^9.0.1",
